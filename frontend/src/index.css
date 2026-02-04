@@ -1,0 +1,112 @@
+@import "tailwindcss";
+@import "tailwindcss";
+
+@theme {
+  /* BACKGROUNDS */
+  --color-bg: #212121;
+  --color-surface: #1b1b1b;
+  --color-input: #2a2a2a;
+  --color-border: #333333;
+
+  /* BRAND */
+  --color-primary: #1771cf;
+  --color-primary-hover: #0f5bb5;
+  --color-secondary: #3a3a3a;
+  --color-accent: #0D4480;
+
+  /* TEXT */
+  --color-text-main: #ffffff;
+  --color-text-muted: #b6b6b6;
+  --color-text-disabled: #777777;
+  --color-text-inverse: #000000;
+
+  /* STATUS */
+  --color-success: #22c55e;
+  --color-warning: #f59e0b;
+  --color-danger: #ef4444;
+  --color-info: #3b82f6;
+
+  /* DISABLED */
+  --color-disabled: #555555;
+  --color-not-allowed: #444444;
+}
+
+select {
+  -webkit-appearance: none; 
+  -moz-appearance: none;    
+  appearance: none;         
+}
+
+select option {
+  background-color: var(--color-surface);  
+  color: var(--color-text-main);     
+}
+
+html, body, #root {
+  font-family: 'Cabinet Grotesk', sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-text-main);
+  -webkit-user-select: none; 
+  -moz-user-select: none;    
+  -ms-user-select: none;     
+  user-select: none;   
+  scroll-behavior: smooth;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+button{
+  cursor: pointer;
+}
+
+button:hover,
+a:hover {
+    text-decoration: none !important;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+button:disabled,
+input:disabled,
+select:disabled,
+textarea:disabled {
+  cursor: not-allowed;
+}
+
+a {
+  text-decoration: none;
+  color: var(--color-text-muted);
+  cursor: pointer;
+}
+
+a:hover {
+  color: var(--color-text-main);
+  transition: color 0.1s ease-in-out;
+  text-decoration: underline;
+}
+
+
+/* Parallax effect classes */
+.parallax {
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+/* Animation delays */
+.animation-delay-100 {
+  animation-delay: 100ms;
+}
+
+.animation-delay-200 {
+  animation-delay: 200ms;
+}
+
+.animation-delay-300 {
+  animation-delay: 300ms;
+}
