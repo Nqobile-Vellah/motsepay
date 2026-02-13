@@ -5,6 +5,7 @@ import { useNavigate, useLocation } from "react-router-dom";
 import AuthLayout from "../components/AuthLayout";
 import Logo from "../components/Logo";
 import PrimaryButton from "../components/PrimaryButton";
+import InputField from "../components/InputField";
 
 export default function SignupPassword() {
   const navigate = useNavigate();
@@ -42,13 +43,12 @@ export default function SignupPassword() {
 
       {/* Password input with eye toggle */}
       <div className="relative mb-4">
-        <input
-          type={showPassword ? "text" : "password"}
-          value={password}
-          onChange={(e) => setPassword(e.target.value)}
-          placeholder="Enter password"
-          className="w-full px-4 py-3 rounded-lg bg-transparent border border-border"
-        />
+        <InputField
+        label="Password"
+        type={showPassword ? "text" : "password"}
+        value={password}
+        onChange={(e) => setPassword(e.target.value)}
+      />
 
         <button
           type="button"

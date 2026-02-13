@@ -14,9 +14,16 @@ import Properties from "./pages/Properties";
 import Analytics from "./pages/Analytics";
 import Payments from "./pages/Payments";
 import Notifications from "./pages/Notifications";
+import Settings from "./pages/Settings";
+import Terms from "./pages/Terms";
+import Privacy from "./pages/Privacy";
+import About from "./pages/About";
+import Security from "./pages/Security";
+import Cookies from "./pages/Cookies";
+
 export default function App() {
   return (
-    <div className="bg-bg min-h-screen">
+    <div className="bg-bg">
       <Routes>
         {/* Auth Pages */}
         <Route path="/" element={<LandingPage />} />
@@ -28,6 +35,7 @@ export default function App() {
         <Route path="/login-password" element={<LoginPassword />} />
         <Route path="/login-email" element={<EmailLogin />} />
         <Route path="/forgot-password" element={<ForgotPassword />} />
+
         
         {/* Dashboard Layout - Wraps all dashboard pages */}
         <Route path="/dashboard" element={<DashboardLayout />}>
@@ -37,7 +45,17 @@ export default function App() {
           <Route path="analytics" element={<Analytics />} />
           <Route path="payments" element={<Payments />} />
           <Route path="notifications" element={<Notifications />} />
+          <Route path="settings" element={<Settings />} /> 
         </Route>
+
+        {/* Footer */}
+        <Route path="/terms" element={<Terms />} />
+        <Route path="/privacy" element={<Privacy />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/security" element={<Security/>} />
+        <Route path="/cookies" element={<Cookies />} />
+        
+        
       </Routes>
     </div>
   );

@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { FiTrendingUp, FiDollarSign, FiUsers, FiHome, FiCalendar, FiBarChart2, FiEye, FiDownload } from 'react-icons/fi';
+import { FiTrendingUp, FiLayers, FiUsers, FiHome, FiCalendar, FiBarChart2, FiEye, FiDownload } from 'react-icons/fi';
 
 export default function Analytics() {
   // State for tracking if user has data
@@ -177,7 +177,7 @@ export default function Analytics() {
           <div className="max-w-md mx-auto text-center">
             {/* Icon/Illustration */}
             <div className="w-20 h-20 mx-auto mb-6 rounded-full bg-primary/20 flex items-center justify-center">
-              <FiBarChart2 size={32} className="text-primary" />
+              <FiLayers size={32} className="text-primary" />
             </div>
             
             {/* Message */}

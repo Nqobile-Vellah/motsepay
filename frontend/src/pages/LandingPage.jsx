@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import { FiCreditCard, FiBarChart2, FiCheck, FiHome, FiBell, FiCalendar, FiArrowUpRight  } from 'react-icons/fi';
+import { FiCreditCard, FiLayers, FiCheck, FiHome, FiBell, FiCalendar, FiArrowUpRight  } from 'react-icons/fi';
 import Logo from "../components/Logo";
 import PrimaryButton from "../components/PrimaryButton";
 import InputField from "../components/InputField";
@@ -28,7 +28,7 @@ export default function LandingPage() {
   };
 
   return (
-    <div className="min-h-screen bg-bg text-white overflow-x-hidden">
+    <div className="bg-bg text-white">
       {/* Navigation */}
       <nav className={`fixed w-full z-50 transition-all duration-300 ${scrolled ? 'bg-surface/90 backdrop-blur-md py-3 shadow-lg' : 'bg-transparent py-6'}`}>
         <div className="container mx-auto px-4 md:px-8">
@@ -117,8 +117,7 @@ export default function LandingPage() {
                 Simplify Your <span className="text-primary">Property Rates</span> Payments
               </h1>
               <p className="text-xl text-gray-300 mb-8 max-w-lg">
-                Join thousands of Gaborone homeowners who trust MotsePay to manage their property rates with ease.
-              </p>
+Join homeowners across Botswana who rely on MotsePay to manage their property rates simply and securely.              </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link to="/signup">
                 <button className="px-6 py-3 rounded-full bg-primary text-white hover:bg-primary/90 transition-colors font-medium">
@@ -352,7 +351,7 @@ export default function LandingPage() {
         <div className="absolute inset-0 bg-linear-to-r from-primary/20 to-purple-500/20 rounded-2xl blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
         <div className="relative bg-surface rounded-2xl p-8 border border-border group-hover:border-primary/30 transition-all duration-300">
           <div className="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
-            <FiBarChart2 className="text-primary text-2xl" />
+            <FiLayers className="text-primary text-2xl" />
           </div>
           <h3 className="text-xl font-semibold mb-4">Smart Analytics</h3>
           <p className="text-gray-400 mb-6">Track spending patterns and get insights on your payments</p>

@@ -210,7 +210,7 @@ export default function SignupUserInfo() {
         />
         I agree to the{" "}
         <a href="/terms" className="underline text-white">
-          Terms of Service
+        Terms of Service
         </a>{" "}
         and{" "}
         <a href="/privacy" className="underline text-white">
